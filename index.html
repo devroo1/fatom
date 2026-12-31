@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#070b24">
-<title> فطوم ❤️</title>
+<title>فطوم 💘</title>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@700&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
@@ -131,7 +131,7 @@ function scene(){
   cv.style.opacity=1-p*.8;
   $('sun').style.transform=`translateY(${32*(1-p)}vmin)`;
   document.querySelectorAll('article p').forEach(e=>{ if(e.getBoundingClientRect().top<innerHeight*.72) e.classList.add('in'); });
-  if(!document.body.classList.contains('done') && $('ring').getBoundingClientRect().top<innerHeight*.6){
+  if(!document.body.classList.contains('done') && document.querySelector('article p:last-child').classList.contains('in')){
     draw(); document.body.classList.add('done');
   }
 }
